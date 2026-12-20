@@ -23,9 +23,9 @@
         <maven.compiler.target>17</maven.compiler.target>
 
         <!-- SonarQube & JaCoCo Configuration -->
-        <sonar.projectKey>stud-reg-war</sonar.projectKey>
-        <sonar.projectName>Student Registration WAR</sonar.projectName>
-        <sonar.host.url>http://localhost:9000</sonar.host.url>
+               <sonar.projectKey>student-new-app</sonar.projectKey>
+        <sonar.projectName>student-new-app</sonar.projectName>
+        <sonar.host.url>http://98.93.79.207:9000</sonar.host.url>
         <sonar.coverage.jacoco.xmlReportPaths>${project.build.directory}/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
     </properties>
 
