@@ -35,3 +35,5 @@ A Simple Java based Web App with a registration page and the result page. It is 
 - Deploy the war package in the Tomcat Server's deployment directory "**webapps**" using the command "**cp target/stud-reg-war-0.0.1-SNAPSHOT.war /var/lib/tomcat10/webapps**"
 - Access in the browser using the url "**http://<EC2_Public_IP_or_DNS>:8080/stud-reg-war-0.0.1-SNAPSHOT**"
 
+
+
