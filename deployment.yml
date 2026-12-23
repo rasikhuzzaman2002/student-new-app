@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: student-reg-container
-        image: rasikhuzzaman/student-reg-war:latest
+        image: rasikhuzzaman/student-new-app:latest
         ports:
         - containerPort: 8080
         resources:

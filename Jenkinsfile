@@ -3,7 +3,7 @@ pipeline {
     
     environment {
         DOCKER_HUB_USER = "rasikhuzzaman"
-        IMAGE_NAME      = "student-reg-war"
+        IMAGE_NAME      = "student-new-app"
         REGION          = "us-east-1"
         CLUSTER_NAME    = "student-new-app-cluster"
     }
