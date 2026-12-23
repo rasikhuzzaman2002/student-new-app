@@ -5,7 +5,7 @@ pipeline {
         DOCKER_HUB_USER = "rasikhuzzaman"
         IMAGE_NAME      = "student-reg-war"
         REGION          = "us-east-1"
-        CLUSTER_NAME    = "stud-reg-cluster"
+        CLUSTER_NAME    = "student-new-app-cluster"
     }
 
     stages {
